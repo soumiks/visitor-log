@@ -1,0 +1,12 @@
+{
+  "name": "visitor-log",
+  "version": "1.0.0",
+  "description": "A simple ServiceNow Visitor Log application",
+  "scripts": {
+    "build": "snc sdk build",
+    "deploy": "snc sdk deploy"
+  },
+  "dependencies": {
+    "@servicenow/sdk": "latest"
+  }
+}
